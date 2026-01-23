@@ -1,41 +1,41 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Itunuoluwa Medical Centre | Quality Healthcare in Ado Ekiti</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Itunuoluwa Medical Centre | Quality Healthcare in Ado Ekiti</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
         :root {
-            --primary-color: #0d5c9d;
-            --secondary-color: #1e88e5;
+            --primary-color: purple;/*#0d5c9d;*/
+            --secondary-color: gold; /*#1e88e5;*/
             --accent-color: #43a047;
             --light-color: #f8f9fa;
             --dark-color: #333;
             --gray-color: #6c757d;
             --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
         }
-        
+
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
         }
-        
+
         body {
             line-height: 1.6;
-            color: var(--dark-color);
+color: var(--dark-color);
             background-color: #f5f7fa;
         }
-        
+
         .container {
             width: 90%;
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 15px;
         }
-        
+
         /* Header Styles */
         header {
             background-color: white;
@@ -44,43 +44,43 @@
             top: 0;
             z-index: 1000;
         }
-        
+
         .header-top {
             background-color: var(--primary-color);
             color: white;
             padding: 10px 0;
             font-size: 0.9rem;
         }
-        
+
         .header-top .container {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
-        
+
         .contact-info span {
             margin-right: 20px;
         }
-        
+
         .contact-info i {
             margin-right: 5px;
         }
-        
+
         .header-main {
             padding: 15px 0;
         }
-        
+
         .logo-section {
             display: flex;
             align-items: center;
             justify-content: space-between;
         }
-        
+
         .logo-container {
             display: flex;
             align-items: center;
         }
-        
+
         .hospital-logo {
             width: 70px;
             height: 70px;
@@ -90,21 +90,21 @@
             align-items: center;
             justify-content: center;
             margin-right: 15px;
-            color: white;
+color: white;
             font-size: 2rem;
         }
-        
+
         .hospital-info h1 {
-            color: var(--primary-color);
+color: var(--primary-color);
             font-size: 1.8rem;
             line-height: 1.2;
         }
-        
+
         .hospital-info p {
-            color: var(--gray-color);
+color: var(--gray-color);
             font-size: 0.9rem;
         }
-        
+
         .director-image {
             width: 100px;
             height: 100px;
@@ -112,102 +112,102 @@
             overflow: hidden;
             border: 3px solid var(--secondary-color);
         }
-        
+
         .director-image img {
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
-        
+
         /* Navigation */
-        nav {
+nav {
             background-color: var(--primary-color);
         }
-        
+
         .nav-container {
             display: flex;
             justify-content: space-between;
             align-items: center;
         }
-        
+
         .nav-links {
             display: flex;
             list-style: none;
         }
-        
+
         .nav-links li {
             position: relative;
         }
-        
+
         .nav-links a {
-            color: white;
+color: white;
             text-decoration: none;
             padding: 15px 20px;
             display: block;
             transition: background-color 0.3s;
         }
-        
+
         .nav-links a:hover {
             background-color: var(--secondary-color);
         }
-        
+
         .mobile-menu-btn {
             display: none;
             background: none;
             border: none;
-            color: white;
+color: white;
             font-size: 1.5rem;
             cursor: pointer;
         }
-        
+
         /* Hero Section */
         .hero {
-            background: linear-gradient(rgba(13, 92, 157, 0.8), rgba(13, 92, 157, 0.9)), url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1153&q=80');
+            background: linear-gradient(rgba(13, 92, 157, 0.8), rgba(13, 92, 157, 0.9)), url('img/itunu_oluwa.png');
             background-size: cover;
             background-position: center;
-            color: white;
+color: white;
             padding: 100px 0;
             text-align: center;
         }
-        
+
         .hero h2 {
             font-size: 2.5rem;
             margin-bottom: 20px;
         }
-        
+
         .hero p {
             font-size: 1.2rem;
             max-width: 700px;
             margin: 0 auto 30px;
         }
-        
+
         .cta-button {
             display: inline-block;
             background-color: var(--accent-color);
-            color: white;
+color: white;
             padding: 12px 30px;
             border-radius: 5px;
             text-decoration: none;
             font-weight: bold;
             transition: background-color 0.3s;
         }
-        
+
         .cta-button:hover {
             background-color: #2e7d32;
         }
-        
+
         /* Main Content */
         .main-content {
             padding: 80px 0;
         }
-        
+
         .section-title {
             text-align: center;
             margin-bottom: 50px;
-            color: var(--primary-color);
+color: var(--primary-color);
             position: relative;
         }
-        
+
         .section-title:after {
             content: '';
             position: absolute;
@@ -218,7 +218,7 @@
             left: 50%;
             transform: translateX(-50%);
         }
-        
+
         /* Services Section */
         .services {
             display: grid;
@@ -226,7 +226,7 @@
             gap: 30px;
             margin-bottom: 60px;
         }
-        
+
         .service-card {
             background-color: white;
             border-radius: 8px;
@@ -234,30 +234,30 @@
             box-shadow: var(--shadow);
             transition: transform 0.3s;
         }
-        
+
         .service-card:hover {
             transform: translateY(-10px);
         }
-        
+
         .service-icon {
             background-color: var(--primary-color);
-            color: white;
+color: white;
             height: 80px;
             display: flex;
             align-items: center;
             justify-content: center;
             font-size: 2.5rem;
         }
-        
+
         .service-content {
             padding: 25px;
         }
-        
+
         .service-content h3 {
-            color: var(--primary-color);
+color: var(--primary-color);
             margin-bottom: 15px;
         }
-        
+
         /* Payment Section */
         .payment-section {
             background-color: white;
@@ -266,43 +266,43 @@
             box-shadow: var(--shadow);
             margin-bottom: 60px;
         }
-        
+
         .payment-info {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 30px;
             margin-top: 30px;
         }
-        
+
         .bank-account, .monie-point {
             background-color: #f8f9fa;
             padding: 25px;
             border-radius: 8px;
             border-left: 4px solid var(--primary-color);
         }
-        
+
         .payment-method h3 {
-            color: var(--primary-color);
+color: var(--primary-color);
             margin-bottom: 15px;
             display: flex;
             align-items: center;
         }
-        
+
         .payment-method h3 i {
             margin-right: 10px;
         }
-        
+
         .account-number {
             font-size: 1.5rem;
             font-weight: bold;
-            color: var(--dark-color);
+color: var(--dark-color);
             background-color: white;
             padding: 10px 15px;
             border-radius: 5px;
             margin: 15px 0;
             display: inline-block;
         }
-        
+
         /* About Director */
         .director-section {
             display: flex;
@@ -311,13 +311,13 @@
             align-items: center;
             margin-bottom: 60px;
         }
-        
+
         .director-photo {
             flex: 1;
             min-width: 300px;
             text-align: center;
         }
-        
+
         .director-photo img {
             width: 300px;
             height: 300px;
@@ -325,46 +325,46 @@
             object-fit: cover;
             border: 5px solid var(--secondary-color);
         }
-        
+
         .director-details {
             flex: 2;
             min-width: 300px;
         }
-        
+
         .director-details h3 {
-            color: var(--primary-color);
+color: var(--primary-color);
             margin-bottom: 15px;
             font-size: 1.8rem;
         }
-        
+
         .director-details h4 {
-            color: var(--accent-color);
+color: gold;
             margin-bottom: 20px;
             font-weight: normal;
         }
-        
+
         /* Contact Section */
         .contact-section {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
             gap: 40px;
         }
-        
+
         .contact-info {
             background-color: white;
             padding: 30px;
             border-radius: 8px;
             box-shadow: var(--shadow);
         }
-        
+
         .contact-item {
             display: flex;
             margin-bottom: 25px;
         }
-        
+
         .contact-icon {
             background-color: var(--primary-color);
-            color: white;
+color: white;
             width: 50px;
             height: 50px;
             border-radius: 50%;
@@ -374,24 +374,24 @@
             margin-right: 15px;
             flex-shrink: 0;
         }
-        
+
         .contact-form {
             background-color: white;
             padding: 30px;
             border-radius: 8px;
             box-shadow: var(--shadow);
         }
-        
+
         .form-group {
             margin-bottom: 20px;
         }
-        
+
         .form-group label {
             display: block;
             margin-bottom: 8px;
-            color: var(--dark-color);
+color: var(--dark-color);
         }
-        
+
         .form-control {
             width: 100%;
             padding: 12px 15px;
@@ -399,28 +399,28 @@
             border-radius: 5px;
             font-size: 1rem;
         }
-        
+
         /* Footer */
         footer {
             background-color: var(--primary-color);
-            color: white;
+color: white;
             padding: 60px 0 20px;
         }
-        
+
         .footer-content {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 40px;
             margin-bottom: 40px;
         }
-        
+
         .footer-column h3 {
             font-size: 1.3rem;
             margin-bottom: 20px;
             position: relative;
             padding-bottom: 10px;
         }
-        
+
         .footer-column h3:after {
             content: '';
             position: absolute;
@@ -430,50 +430,50 @@
             bottom: 0;
             left: 0;
         }
-        
+
         .footer-links {
             list-style: none;
         }
-        
+
         .footer-links li {
             margin-bottom: 10px;
         }
-        
+
         .footer-links a {
-            color: #ddd;
+color: #ddd;
             text-decoration: none;
             transition: color 0.3s;
         }
-        
+
         .footer-links a:hover {
-            color: white;
+color: white;
         }
-        
+
         .copyright {
             text-align: center;
             padding-top: 20px;
             border-top: 1px solid rgba(255, 255, 255, 0.1);
             font-size: 0.9rem;
-            color: #ddd;
+color: #ddd;
         }
-        
+
         /* Responsive Styles */
         @media (max-width: 992px) {
             .hero h2 {
                 font-size: 2rem;
             }
-            
+
             .director-photo img {
                 width: 250px;
                 height: 250px;
             }
         }
-        
+
         @media (max-width: 768px) {
             .mobile-menu-btn {
                 display: block;
             }
-            
+
             .nav-links {
                 position: fixed;
                 top: 0;
@@ -486,451 +486,453 @@
                 transition: right 0.3s;
                 z-index: 1001;
             }
-            
+
             .nav-links.active {
                 right: 0;
             }
-            
+
             .nav-links li {
                 width: 100%;
             }
-            
+
             .nav-links a {
                 padding: 20px;
                 border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             }
-            
+
             .hero {
                 padding: 80px 0;
             }
-            
+
             .hero h2 {
                 font-size: 1.8rem;
             }
-            
+
             .payment-section {
                 padding: 30px 20px;
             }
-            
+
             .director-photo, .director-details {
                 min-width: 100%;
             }
         }
-        
+
         @media (max-width: 576px) {
             .header-top .container {
                 flex-direction: column;
                 gap: 10px;
                 text-align: center;
             }
-            
+
             .logo-section {
                 flex-direction: column;
                 gap: 20px;
             }
-            
+
             .hospital-info h1 {
                 font-size: 1.5rem;
                 text-align: center;
             }
-            
+
             .hero {
                 padding: 60px 0;
             }
-            
+
             .hero h2 {
                 font-size: 1.5rem;
             }
-            
+
             .hero p {
                 font-size: 1rem;
             }
         }
-    </style>
+</style>
 </head>
 <body>
-    <!-- Header Section -->
-    <header>
-        <div class="header-top">
-            <div class="container">
-                <div class="contact-info">
-                    <span><i class="fas fa-phone"></i> 0813-456-7890</span>
-                    <span><i class="fas fa-envelope"></i> info@itunuoluwamedical.com</span>
-                </div>
-                <div class="opening-hours">
-                    <span><i class="fas fa-clock"></i> Mon-Sun: 24/7 Emergency Services</span>
-                </div>
-            </div>
-        </div>
-        
-        <div class="header-main">
-            <div class="container">
-                <div class="logo-section">
-                    <div class="logo-container">
-                        <div class="hospital-logo">
-                            <i class="fas fa-plus-square"></i>
-                        </div>
-                        <div class="hospital-info">
-                            <h1>Itunuoluwa Medical Centre</h1>
-                            <p>Ekute Quarters, Ado Ekiti, Ekiti State</p>
-                            <p>Providing Quality Healthcare Since 2005</p>
-                        </div>
-                    </div>
-                    <div class="director-image">
-                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Dr. Ige Taiwo, Medical Director">
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <nav>
-            <div class="container nav-container">
-                <button class="mobile-menu-btn">
-                    <i class="fas fa-bars"></i>
-                </button>
-                <ul class="nav-links">
-                    <li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
-                    <li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
-                    <li><a href="#services"><i class="fas fa-stethoscope"></i> Services</a></li>
-                    <li><a href="#appointment"><i class="fas fa-calendar-check"></i> Appointment</a></li>
-                    <li><a href="#payment"><i class="fas fa-credit-card"></i> Payment</a></li>
-                    <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
-                    <li><a href="#patient-portal"><i class="fas fa-user-injured"></i> Patient Portal</a></li>
-                </ul>
-            </div>
-        </nav>
-    </header>
+<!-- Header Section -->
+<header>
+<div class="header-top">
+<div class="container">
+<div class="contact-info">
+<span><i class="fas fa-phone"></i>080-603-93744</span>
+<span><i class="fas fa-envelope"></i> info@itunuoluwamedical.com</span>
+</div>
+<div class="opening-hours">
+<span><i class="fas fa-clock"></i> Mon-Sun: 24/7 Emergency Services</span>
+</div>
+</div>
+</div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <h2>Quality Healthcare Services for You and Your Family</h2>
-            <p>Itunuoluwa Medical Centre provides comprehensive medical services with state-of-the-art facilities and a compassionate team of healthcare professionals led by Dr. Ige Taiwo.</p>
-            <a href="#appointment" class="cta-button">Book an Appointment</a>
-        </div>
-    </section>
+<div class="header-main">
+<div class="container">
+<div class="logo-section">
+<div class="logo-container">
+<div class="hospital-logo">
+<img src="img/imz.png"></img>
+<i class="fas fa-plus-square"></i>
+</div>
+<div class="hospital-info">
+<h1>Itunuoluwa Medical Centre</h1>
+<p>Ekute Quarters, Ado Ekiti, Ekiti State Behind Ado community Ado-Ekiti</p>
+<p>Providing Quality Healthcare Since 2012</p>
+</div>
+</div>
+<div class="director-image">
+<img src="img/itunu_oluwa.png" alt="Dr.IgeTaiwo, Medical Director">
+</div>
+</div>
+</div>
+</div>
 
-    <!-- Main Content -->
-    <main class="main-content">
-        <div class="container">
-            <!-- Services Section -->
-            <section id="services">
-                <h2 class="section-title">Our Medical Services</h2>
-                <div class="services">
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-heartbeat"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>Emergency Care</h3>
-                            <p>24/7 emergency medical services with fully equipped ambulance and emergency response team.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-user-md"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>General Consultation</h3>
-                            <p>Comprehensive medical consultations for all age groups with experienced physicians.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-baby"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>Maternity & Pediatrics</h3>
-                            <p>Full maternity care, pediatric services, immunization, and child wellness programs.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-flask"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>Laboratory Services</h3>
-                            <p>Modern diagnostic laboratory with comprehensive testing facilities and quick results.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-x-ray"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>Radiology & Imaging</h3>
-                            <p>Advanced imaging services including X-ray, ultrasound, and echocardiography.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">
-                            <i class="fas fa-prescription-bottle-alt"></i>
-                        </div>
-                        <div class="service-content">
-                            <h3>Pharmacy</h3>
-                            <p>Well-stocked pharmacy with genuine medications available 24 hours for in-patients.</p>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Payment Information -->
-            <section id="payment">
-                <h2 class="section-title">Payment Information</h2>
-                <div class="payment-section">
-                    <p>For your convenience, we accept payments through multiple channels. Please use the account details below for bank transfers or MoniePoint payments.</p>
-                    
-                    <div class="payment-info">
-                        <div class="payment-method bank-account">
-                            <h3><i class="fas fa-university"></i> Access Bank</h3>
-                            <p>Account Name: Itunuoluwa Medical Centre</p>
-                            <div class="account-number">0098022879</div>
-                            <p>Use this account for direct bank transfers, online payments, or at any Access Bank branch.</p>
-                        </div>
-                        
-                        <div class="payment-method monie-point">
-                            <h3><i class="fas fa-mobile-alt"></i> MoniePoint Payment</h3>
-                            <p>MoniePoint Account Number:</p>
-                            <div class="account-number">8231727624</div>
-                            <p>Use this number to make payments via MoniePoint agent or mobile app.</p>
-                        </div>
-                    </div>
-                    
-                    <div style="margin-top: 30px; padding: 15px; background-color: #e8f5e9; border-radius: 5px;">
-                        <p><strong>Important:</strong> Always include your patient ID or full name as a payment reference. Send payment confirmation to accounts@itunuoluwamedical.com or WhatsApp to 0813-456-7890.</p>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- About Director -->
-            <section id="about">
-                <h2 class="section-title">Our Medical Director</h2>
-                <div class="director-section">
-                    <div class="director-photo">
-                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80" alt="Dr. Ige Taiwo">
-                        <h3>Dr. Ige Taiwo</h3>
-                        <p>Medical Director</p>
-                    </div>
-                    
-                    <div class="director-details">
-                        <h3>About Dr. Ige Taiwo</h3>
-                        <h4>MBBS, FWACS (General Surgery)</h4>
-                        <p>Dr. Ige Taiwo is a seasoned medical practitioner with over 20 years of experience in healthcare delivery. He obtained his medical degree from the University of Ibadan and completed his residency in General Surgery.</p>
-                        <p>As the founder and Medical Director of Itunuoluwa Medical Centre, Dr. Taiwo has been instrumental in establishing a patient-centered healthcare facility that combines medical excellence with compassionate care.</p>
-                        <p>His vision for Itunuoluwa Medical Centre is to provide accessible, quality healthcare to the residents of Ado Ekiti and surrounding communities, leveraging modern medical technology and a dedicated team of healthcare professionals.</p>
-                        <p>Dr. Taiwo is a member of the Nigerian Medical Association (NMA) and the West African College of Surgeons (WACS). He regularly participates in medical conferences and continuous medical education programs to stay updated with the latest advancements in medical practice.</p>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Contact Section -->
-            <section id="contact">
-                <h2 class="section-title">Contact Us</h2>
-                <div class="contact-section">
-                    <div class="contact-info">
-                        <h3>Visit Our Medical Centre</h3>
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div>
-                                <h4>Address</h4>
-                                <p>Ekute Quarters, Along Iworoko Road,<br>Ado Ekiti, Ekiti State, Nigeria</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div>
-                                <h4>Phone Numbers</h4>
-                                <p>Emergency: 0813-456-7890<br>
-                                Reception: 0812-345-6789<br>
-                                Appointment: 0810-987-6543</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-envelope"></i>
-                            </div>
-                            <div>
-                                <h4>Email Addresses</h4>
-                                <p>General: info@itunuoluwamedical.com<br>
+<nav>
+<div class="container nav-container">
+<button class="mobile-menu-btn">
+<i class="fas fa-bars"></i>
+</button>
+<ul class="nav-links">
+<li><a href="#home"><i class="fas fa-home"></i> Home</a></li>
+<li><a href="#about"><i class="fas fa-info-circle"></i> About Us</a></li>
+<li><a href="#services"><i class="fas fa-stethoscope"></i> Services</a></li>
+<li><a href="#appointment"><i class="fas fa-calendar-check"></i> Appointment</a></li>
+<li><a href="#payment"><i class="fas fa-credit-card"></i> Payment</a></li>
+<li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+<li><a href="#patient-portal"><i class="fas fa-user-injured"></i> Patient Portal</a></li>
+</ul>
+</div>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<div class="container">
+<h2>Quality Healthcare Services for You and Your Family</h2>
+<p>Itunuoluwa Medical Centre provides comprehensive medical services with state-of-the-art facilities and a compassionate team of healthcare professionals led by Dr.Ige Taiwo.</p>
+<a href="#appointment" class="cta-button">Book an Appointment</a>
+</div>
+</section>
+
+<!-- Main Content -->
+<main class="main-content">
+<div class="container">
+<!-- Services Section -->
+<section id="services">
+<h2 class="section-title">Our Medical Services</h2>
+<div class="services">
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-heartbeat"></i>
+</div>
+<div class="service-content">
+<h3>Emergency Care</h3>
+<p>24/7 emergency medical services with fully equipped ambulance and emergency response team.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-user-md"></i>
+</div>
+<div class="service-content">
+<h3>General Consultation</h3>
+<p>Comprehensive medical consultations for all age groups with experienced physicians.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-baby"></i>
+</div>
+<div class="service-content">
+<h3>Maternity &Pediatrics</h3>
+<p>Full maternity care, pediatric services, immunization, and child wellness programs.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-flask"></i>
+</div>
+<div class="service-content">
+<h3>Laboratory Services</h3>
+<p>Modern diagnostic laboratory with comprehensive testing facilities and quick results.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-x-ray"></i>
+</div>
+<div class="service-content">
+<h3>Radiology & Imaging</h3>
+<p>Advanced imaging services including X-ray, ultrasound, and echocardiography.</p>
+</div>
+</div>
+
+<div class="service-card">
+<div class="service-icon">
+<i class="fas fa-prescription-bottle-alt"></i>
+</div>
+<div class="service-content">
+<h3>Pharmacy</h3>
+<p>Well-stocked pharmacy with genuine medications available 24 hours for in-patients.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Payment Information -->
+<section id="payment">
+<h2 class="section-title">Payment Information</h2>
+<div class="payment-section">
+<p>For your convenience, we accept payments through multiple channels. Please use the account details below for bank transfers or MoniePoint payments.</p>
+
+<div class="payment-info">
+<div class="payment-method bank-account">
+<h3><i class="fas fa-university"></i> Access Bank</h3>
+<p>Account Name: Itunuoluwa Medical Centre</p>
+<div class="account-number">0098022879</div>
+<p>Use this account for direct bank transfers, online payments, or at any Access Bank branch.</p>
+</div>
+
+<div class="payment-method monie-point">
+<h3><i class="fas fa-mobile-alt"></i>MoniePoint Payment</h3>
+<p>MoniePoint Account Number:</p>
+<div class="account-number">8231727624</div>
+<p>Use this number to make payments via MoniePoint agent or mobile app.</p>
+</div>
+</div>
+
+<div style="margin-top: 30px; padding: 15px; background-color: #e8f5e9; border-radius: 5px;">
+<p><strong>Important:</strong> Always include your patient ID or full name as a payment reference. Send payment confirmation to   WhatsApp to 080-603-937-44 or 090-292-474-34</p>
+</div>
+</div>
+</section>
+
+<!-- About Director -->
+<section id="about">
+<h2 class="section-title">Our Medical Director</h2>
+<div class="director-section">
+<div class="director-photo">
+<img src="img/itunu_medical" alt="Dr.IgeTaiwo">
+<h3>Dr.Ige Taiwo</h3>
+<p>Medical Director</p>
+</div>
+
+<div class="director-details">
+<h3>About Dr.IgeTaiwo</h3>
+<h4>MBBS, FWACS (General Surgery)</h4>
+<p>Dr.IgeTaiwo is a seasoned medical practitioner with over 20 years of experience in healthcare delivery. He obtained his medical degree from the University of Ibadan and completed his residency in General Surgery.</p>
+<p>As the founder and Medical Director of Itunuoluwa Medical Centre, Dr.Taiwo has been instrumental in establishing a patient-centered healthcare facility that combines medical excellence with compassionate care.</p>
+<p>His vision for Itunuoluwa Medical Centre is to provide accessible, quality healthcare to the residents of Ado Ekiti and surrounding communities, leveraging modern medical technology and a dedicated team of healthcare professionals.</p>
+<p>Dr.Taiwo is a member of the Nigerian Medical Association (NMA) and the West African College of Surgeons (WACS). He regularly participates in medical conferences and continuous medical education programs to stay updated with the latest advancements in medical practice.</p>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<h2 class="section-title">Contact Us</h2>
+<div class="contact-section">
+<div class="contact-info">
+<h3>Visit Our Medical Centre</h3>
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-map-marker-alt"></i>
+</div>
+<div>
+<h4>Address</h4>
+<p>Ekute Quarters, Along Ado Community Road , Plot 4 <br>Ado Ekiti, Ekiti State, Nigeria</p>
+</div>
+</div>
+
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-phone"></i>
+</div>
+<div>
+<h4>Phone Numbers</h4>
+<p>Emergency: 090-292-474-34<br>
+                                Reception: 080-603-937-44<br>
+                                Appointment: 090-292-474-34</p>
+</div>
+</div>
+
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-envelope"></i>
+</div>
+<div>
+<h4>Email Addresses</h4>
+<p>General: info@itunuoluwamedical.com<br>
                                 Appointments: appointments@itunuoluwamedical.com<br>
-                                Billing: accounts@itunuoluwamedical.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-clock"></i>
-                            </div>
-                            <div>
-                                <h4>Opening Hours</h4>
-                                <p>24/7 Emergency Services<br>
+                                Billing: </p>
+</div>
+</div>
+
+<div class="contact-item">
+<div class="contact-icon">
+<i class="fas fa-clock"></i>
+</div>
+<div>
+<h4>Opening Hours</h4>
+<p>24/7 Emergency Services<br>
                                 Outpatient: Mon-Sat 8:00 AM - 8:00 PM<br>
                                 Sundays: 10:00 AM - 4:00 PM</p>
-                            </div>
-                        </div>
-                    </div>
-                    
-                    <div class="contact-form">
-                        <h3>Send Us a Message</h3>
-                        <form id="messageForm">
-                            <div class="form-group">
-                                <label for="name">Full Name</label>
-                                <input type="text" id="name" class="form-control" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="email">Email Address</label>
-                                <input type="email" id="email" class="form-control" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="phone">Phone Number</label>
-                                <input type="tel" id="phone" class="form-control" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="subject">Subject</label>
-                                <input type="text" id="subject" class="form-control" required>
-                            </div>
-                            
-                            <div class="form-group">
-                                <label for="message">Message</label>
-                                <textarea id="message" class="form-control" rows="5" required></textarea>
-                            </div>
-                            
-                            <button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
-                        </form>
-                    </div>
-                </div>
-            </section>
-            
-            <!-- Appointment Section (Simplified) -->
-            <section id="appointment" style="margin-top: 80px;">
-                <h2 class="section-title">Book an Appointment</h2>
-                <div style="background-color: white; padding: 40px; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
-                    <h3 style="color: var(--primary-color); margin-bottom: 20px;">Schedule Your Visit</h3>
-                    <p style="margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">To book an appointment, you can call us directly, use the contact form above, or visit our patient portal for online scheduling.</p>
-                    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px;">
-                        <a href="tel:08109876543" class="cta-button" style="background-color: var(--primary-color);">
-                            <i class="fas fa-phone"></i> Call to Book
-                        </a>
-                        <a href="#contact" class="cta-button" style="background-color: var(--accent-color);">
-                            <i class="fas fa-envelope"></i> Send Request
-                        </a>
-                        <a href="#patient-portal" class="cta-button" style="background-color: #ff9800;">
-                            <i class="fas fa-user-injured"></i> Patient Portal
-                        </a>
-                    </div>
-                </div>
-            </section>
-        </div>
-    </main>
+</div>
+</div>
+</div>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-column">
-                    <h3>Itunuoluwa Medical Centre</h3>
-                    <p>Providing quality healthcare services to the people of Ado Ekiti and surrounding communities since 2005. Our mission is to deliver compassionate, comprehensive medical care to all.</p>
-                    <div style="margin-top: 20px;">
-                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
-                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-twitter"></i></a>
-                        <a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
-                        <a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-whatsapp"></i></a>
-                    </div>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Quick Links</h3>
-                    <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#services">Our Services</a></li>
-                        <li><a href="#appointment">Book Appointment</a></li>
-                        <li><a href="#payment">Make Payment</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Medical Services</h3>
-                    <ul class="footer-links">
-                        <li><a href="#services">Emergency Care</a></li>
-                        <li><a href="#services">General Consultation</a></li>
-                        <li><a href="#services">Maternity Care</a></li>
-                        <li><a href="#services">Laboratory Services</a></li>
-                        <li><a href="#services">Pharmacy</a></li>
-                    </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Contact Info</h3>
-                    <ul class="footer-links">
-                        <li><i class="fas fa-map-marker-alt"></i> Ekute Quarters, Ado Ekiti</li>
-                        <li><i class="fas fa-phone"></i> 0813-456-7890</li>
-                        <li><i class="fas fa-envelope"></i> info@itunuoluwamedical.com</li>
-                        <li><i class="fas fa-clock"></i> 24/7 Emergency Services</li>
-                    </ul>
-                </div>
-            </div>
-            
-            <div class="copyright">
-                <p>&copy; 2023 Itunuoluwa Medical Centre. All Rights Reserved. | Designed for Quality Healthcare</p>
-            </div>
-        </div>
-    </footer>
+<div class="contact-form">
+<h3>Send Us a Message</h3>
+<form id="messageForm">
+<div class="form-group">
+<label for="name">Full Name</label>
+<input type="text" id="name" class="form-control" required>
+</div>
 
-    <script>
+<div class="form-group">
+<label for="email">Email Address</label>
+<input type="email" id="email" class="form-control" required>
+</div>
+
+<div class="form-group">
+<label for="phone">Phone Number</label>
+<input type="tel" id="phone" class="form-control" required>
+</div>
+
+<div class="form-group">
+<label for="subject">Subject</label>
+<input type="text" id="subject" class="form-control" required>
+</div>
+
+<div class="form-group">
+<label for="message">Message</label>
+<textarea id="message" class="form-control" rows="5" required></textarea>
+</div>
+
+<button type="submit" class="cta-button" style="width: 100%;">Send Message</button>
+</form>
+</div>
+</div>
+</section>
+
+<!-- Appointment Section (Simplified) -->
+<section id="appointment" style="margin-top: 80px;">
+<h2 class="section-title">Book an Appointment</h2>
+<div style="background-color: white; padding: 40px; border-radius: 8px; box-shadow: var(--shadow); text-align: center;">
+<h3 style="color: var(--primary-color); margin-bottom: 20px;">Schedule Your Visit</h3>
+<p style="margin-bottom: 30px; max-width: 700px; margin-left: auto; margin-right: auto;">To book an appointment, you can call us directly, use the contact form above, or visit our patient portal for online scheduling.</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; margin-top: 30px;">
+<a href="tel:08109876543" class="cta-button" style="background-color: var(--primary-color);">
+<i class="fas fa-phone"></i> Call to Book
+</a>
+<a href="#contact" class="cta-button" style="background-color: var(--accent-color);">
+<i class="fas fa-envelope"></i> Send Request
+</a>
+<a href="#patient-portal" class="cta-button" style="background-color: #ff9800;">
+<i class="fas fa-user-injured"></i> Patient Portal
+</a>
+</div>
+</div>
+</section>
+</div>
+</main>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+<div class="footer-content">
+<div class="footer-column">
+<h3>Itunuoluwa Medical Centre</h3>
+<p>Providing quality healthcare services to the people of Ado Ekiti and surrounding communities since 2012. Our mission is to deliver compassionate, comprehensive medical care to all.</p>
+<div style="margin-top: 20px;">
+<a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-facebook"></i></a>
+<a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-twitter"></i></a>
+<a href="#" style="color: white; margin-right: 15px; font-size: 1.2rem;"><i class="fab fa-instagram"></i></a>
+<a href="#" style="color: white; font-size: 1.2rem;"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+
+<div class="footer-column">
+<h3>Quick Links</h3>
+<ul class="footer-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Our Services</a></li>
+<li><a href="#appointment">Book Appointment</a></li>
+<li><a href="#payment">Make Payment</a></li>
+</ul>
+</div>
+
+<div class="footer-column">
+<h3>Medical Services</h3>
+<ul class="footer-links">
+<li><a href="#services">Emergency Care</a></li>
+<li><a href="#services">General Consultation</a></li>
+<li><a href="#services">Maternity Care</a></li>
+<li><a href="#services">Laboratory Services</a></li>
+<li><a href="#services">Pharmacy</a></li>
+</ul>
+</div>
+
+<div class="footer-column">
+<h3>Contact Info</h3>
+<ul class="footer-links">
+<li><i class="fas fa-map-marker-alt"></i>Ekute Quarters, Ado Ekiti</li>
+<li><i class="fas fa-phone"></i> 080-603-937-44</li>
+<li><i class="fas fa-envelope"></i> info@itunuoluwamedical.com</li>
+<li><i class="fas fa-clock"></i> 24/7 Emergency Services</li>
+</ul>
+</div>
+</div>
+
+<div class="copyright">
+<p>&copy; 2026 Itunuoluwa Medical Centre. All Rights Reserved. | Designed for Quality Healthcare</p>
+<p> FOR GOD IS OUR SUFFICIENCY!</p>
+</div>
+</div>
+</footer>
+
+<script>
         // Mobile menu toggle
-        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-        const navLinks = document.querySelector('.nav-links');
-        
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
+constmobileMenuBtn = document.querySelector('.mobile-menu-btn');
+constnavLinks = document.querySelector('.nav-links');
+
+mobileMenuBtn.addEventListener('click', () => {
+navLinks.classList.toggle('active');
         });
-        
+
         // Close mobile menu when clicking on a link
-        document.querySelectorAll('.nav-links a').forEach(link => {
-            link.addEventListener('click', () => {
-                navLinks.classList.remove('active');
+document.querySelectorAll('.nav-links a').forEach(link => {
+link.addEventListener('click', () => {
+navLinks.classList.remove('active');
             });
         });
-        
+
         // Form submission
         document.getElementById('messageForm').addEventListener('submit', function(e) {
-            e.preventDefault();
+e.preventDefault();
             alert('Thank you for your message. We will get back to you soon!');
-            this.reset();
+this.reset();
         });
-        
+
         // Smooth scrolling for navigation links
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+anchor.addEventListener('click', function(e) {
+e.preventDefault();
+
+consttargetId = this.getAttribute('href');
                 if(targetId === '#') return;
-                
-                const targetElement = document.querySelector(targetId);
+
+consttargetElement = document.querySelector(targetId);
                 if(targetElement) {
-                    window.scrollTo({
+window.scrollTo({
                         top: targetElement.offsetTop - 100,
-                        behavior: 'smooth'
+behavior: 'smooth'
                     });
                 }
             });
         });
-    </script>
+</script>
 </body>
 </html>
